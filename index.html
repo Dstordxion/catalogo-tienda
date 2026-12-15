@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Catálogo</title>
+  <meta name="description" content="Catálogo digital: elige tu prenda y pídela por WhatsApp.">
+  <meta name="theme-color" content="#222222">
+  <link rel="stylesheet" href="css/estilos.css">
+  <!-- Datos de la tienda: el único archivo que cambia por cliente -->
+  <script src="config.js"></script>
+</head>
+<body>
+  <header class="encabezado">
+    <div class="marca">
+      <div class="logo" id="logo" aria-hidden="true"></div>
+      <div class="marca-texto">
+        <h1 id="nombre-tienda">Catálogo</h1>
+        <p class="eslogan" id="eslogan"></p>
+      </div>
+      <a class="wa-encabezado" id="wa-encabezado" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-wa"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <div class="barra">
+    <div class="barra-interior">
+      <label class="buscador">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="solo-lectores">Buscar productos</span>
+        <input type="search" id="buscador" placeholder="Buscar playera, vestido…" autocomplete="off" enterkeyhint="search">
+      </label>
+      <nav class="categorias" id="categorias" aria-label="Categorías"></nav>
+    </div>
+  </div>
+
+  <main>
+    <p class="estado" id="estado" role="status" aria-live="polite"></p>
+    <section class="grid" id="productos" aria-label="Productos"></section>
+    <div class="vacio" id="vacio" hidden>
+      <p><strong>No encontramos productos.</strong></p>
+      <p>Prueba con otra palabra o categoría.</p>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="pie-interior">
+      <h2 id="pie-nombre"></h2>
+      <ul class="datos">
+        <li id="pie-direccion-li">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <a id="pie-direccion" target="_blank" rel="noopener"></a>
+        </li>
+        <li id="pie-horario-li">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <span id="pie-horario"></span>
+        </li>
+      </ul>
+      <a class="btn-wa btn-wa-grande" id="pie-wa" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-wa"/></svg>
+        Escríbenos por WhatsApp
+      </a>
+      <p class="credito">© <span id="anio"></span> <span id="pie-nombre-2"></span></p>
+    </div>
+  </footer>
+
+  <!-- Íconos reutilizables -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="ico-wa" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.2-1.4A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3.1.82.83-3-.2-.31a8.2 8.2 0 1 1 6.97 3.82Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.96-.15.17-.29.19-.54.06a6.7 6.7 0 0 1-3.32-2.9c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.41-.56-.42h-.47a.9.9 0 0 0-.66.31 2.77 2.77 0 0 0-.86 2.06 4.8 4.8 0 0 0 1 2.56c.13.16 1.75 2.67 4.24 3.75 1.58.68 2.2.74 2.99.62.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.15-1.18-.06-.1-.23-.16-.48-.29Z"/>
+    </symbol>
+  </svg>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

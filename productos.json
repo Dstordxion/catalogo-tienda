@@ -1,0 +1,82 @@
+[
+  {
+    "nombre": "Playera básica algodón",
+    "precio": 199,
+    "tallas": "CH, M, G, XG",
+    "categoria": "Playeras",
+    "foto_url": "img/demo/01-playera.svg",
+    "disponible": true
+  },
+  {
+    "nombre": "Vestido floral de verano",
+    "precio": 549,
+    "tallas": "CH, M, G",
+    "categoria": "Vestidos",
+    "foto_url": "img/demo/02-vestido.svg",
+    "disponible": true
+  },
+  {
+    "nombre": "Jeans mom fit",
+    "precio": 499,
+    "tallas": "26, 28, 30, 32",
+    "categoria": "Pantalones",
+    "foto_url": "img/demo/03-pantalon.svg",
+    "disponible": true
+  },
+  {
+    "nombre": "Sudadera con capucha",
+    "precio": 459,
+    "tallas": "CH, M, G, XG",
+    "categoria": "Sudaderas",
+    "foto_url": "img/demo/04-sudadera.svg",
+    "disponible": true
+  },
+  {
+    "nombre": "Gorra bordada",
+    "precio": 179,
+    "tallas": "Unitalla",
+    "categoria": "Accesorios",
+    "foto_url": "img/demo/05-gorra.svg",
+    "disponible": true
+  },
+  {
+    "nombre": "Falda plisada",
+    "precio": 329,
+    "tallas": "CH, M, G",
+    "categoria": "Faldas",
+    "foto_url": "img/demo/06-falda.svg",
+    "disponible": true
+  },
+  {
+    "nombre": "Blusa de manta bordada",
+    "precio": 389,
+    "tallas": "CH, M, G",
+    "categoria": "Blusas",
+    "foto_url": "img/demo/07-blusa.svg",
+    "disponible": true
+  },
+  {
+    "nombre": "Playera estampada \"Oaxaca\"",
+    "precio": 249,
+    "tallas": "CH, M, G",
+    "categoria": "Playeras",
+    "foto_url": "img/demo/08-playera.svg",
+    "disponible": false
+  },
+  {
+    "nombre": "Pants deportivo",
+    "precio": 359,
+    "tallas": "CH, M, G, XG",
+    "categoria": "Pantalones",
+    "foto_url": "img/demo/09-pantalon.svg",
+    "disponible": true
+  },
+  {
+    "nombre": "Vestido de noche satinado",
+    "precio": 899,
+    "tallas": "CH, M",
+    "categoria": "Vestidos",
+    "foto_url": "img/demo/10-vestido.svg",
+    "disponible": false
+  }
+]
