@@ -1,11 +1,11 @@
 nombre,precio,tallas,categoria,foto_url,disponible
-Playera básica algodón,199,"CH, M, G, XG",Playeras,img/demo/01-playera.svg,si
-Vestido floral de verano,549,"CH, M, G",Vestidos,img/demo/02-vestido.svg,si
-Jeans mom fit,499,"26, 28, 30, 32",Pantalones,img/demo/03-pantalon.svg,si
-Sudadera con capucha,459,"CH, M, G, XG",Sudaderas,img/demo/04-sudadera.svg,si
-Gorra bordada,179,Unitalla,Accesorios,img/demo/05-gorra.svg,si
-Falda plisada,329,"CH, M, G",Faldas,img/demo/06-falda.svg,si
-Blusa de manta bordada,389,"CH, M, G",Blusas,img/demo/07-blusa.svg,si
-"Playera estampada ""Oaxaca""",249,"CH, M, G",Playeras,img/demo/08-playera.svg,no
-Pants deportivo,359,"CH, M, G, XG",Pantalones,img/demo/09-pantalon.svg,si
-Vestido de noche satinado,899,"CH, M",Vestidos,img/demo/10-vestido.svg,no
+Playera básica algodón,199,"CH, M, G, XG",Playeras,img/01-playera-basica.jpg,si
+Vestido floral de verano,549,"CH, M, G",Vestidos,img/02-vestido-floral.jpg,si
+Jeans mom fit,499,"26, 28, 30, 32",Pantalones,img/03-jeans-mom.jpg,si
+Sudadera con capucha,459,"CH, M, G, XG",Sudaderas,img/04-sudadera-capucha.jpg,si
+Gorra bordada,179,Unitalla,Accesorios,img/05-gorra.jpg,si
+Falda plisada,329,"CH, M, G",Faldas,img/06-falda-plisada.jpg,si
+Blusa de manta bordada,389,"CH, M, G",Blusas,img/07-blusa-manta.jpg,si
+"Playera estampada ""Oaxaca""",249,"CH, M, G",Playeras,img/08-playera-estampada.jpg,no
+Pants deportivo,359,"CH, M, G, XG",Pantalones,img/09-pants-deportivo.jpg,si
+Vestido de noche satinado,899,"CH, M",Vestidos,img/10-vestido-noche.jpg,no

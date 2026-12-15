@@ -4,7 +4,7 @@
     "precio": 199,
     "tallas": "CH, M, G, XG",
     "categoria": "Playeras",
-    "foto_url": "img/demo/01-playera.svg",
+    "foto_url": "img/01-playera-basica.jpg",
     "disponible": true
   },
   {
@@ -12,7 +12,7 @@
     "precio": 549,
     "tallas": "CH, M, G",
     "categoria": "Vestidos",
-    "foto_url": "img/demo/02-vestido.svg",
+    "foto_url": "img/02-vestido-floral.jpg",
     "disponible": true
   },
   {
@@ -20,7 +20,7 @@
     "precio": 499,
     "tallas": "26, 28, 30, 32",
     "categoria": "Pantalones",
-    "foto_url": "img/demo/03-pantalon.svg",
+    "foto_url": "img/03-jeans-mom.jpg",
     "disponible": true
   },
   {
@@ -28,7 +28,7 @@
     "precio": 459,
     "tallas": "CH, M, G, XG",
     "categoria": "Sudaderas",
-    "foto_url": "img/demo/04-sudadera.svg",
+    "foto_url": "img/04-sudadera-capucha.jpg",
     "disponible": true
   },
   {
@@ -36,7 +36,7 @@
     "precio": 179,
     "tallas": "Unitalla",
     "categoria": "Accesorios",
-    "foto_url": "img/demo/05-gorra.svg",
+    "foto_url": "img/05-gorra.jpg",
     "disponible": true
   },
   {
@@ -44,7 +44,7 @@
     "precio": 329,
     "tallas": "CH, M, G",
     "categoria": "Faldas",
-    "foto_url": "img/demo/06-falda.svg",
+    "foto_url": "img/06-falda-plisada.jpg",
     "disponible": true
   },
   {
@@ -52,7 +52,7 @@
     "precio": 389,
     "tallas": "CH, M, G",
     "categoria": "Blusas",
-    "foto_url": "img/demo/07-blusa.svg",
+    "foto_url": "img/07-blusa-manta.jpg",
     "disponible": true
   },
   {
@@ -60,7 +60,7 @@
     "precio": 249,
     "tallas": "CH, M, G",
     "categoria": "Playeras",
-    "foto_url": "img/demo/08-playera.svg",
+    "foto_url": "img/08-playera-estampada.jpg",
     "disponible": false
   },
   {
@@ -68,7 +68,7 @@
     "precio": 359,
     "tallas": "CH, M, G, XG",
     "categoria": "Pantalones",
-    "foto_url": "img/demo/09-pantalon.svg",
+    "foto_url": "img/09-pants-deportivo.jpg",
     "disponible": true
   },
   {
@@ -76,7 +76,7 @@
     "precio": 899,
     "tallas": "CH, M",
     "categoria": "Vestidos",
-    "foto_url": "img/demo/10-vestido.svg",
+    "foto_url": "img/10-vestido-noche.jpg",
     "disponible": false
   }
 ]

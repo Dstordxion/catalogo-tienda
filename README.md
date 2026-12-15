@@ -6,15 +6,17 @@ desde el celular, eligen su talla y piden por WhatsApp con un mensaje ya escrito
 - HTML, CSS y JS puro, sin frameworks y sin compilar nada: funciona en **GitHub Pages**.
 - La tienda edita sus productos en un **Google Sheet**; el sitio se actualiza solo.
 - Si Google falla, se usa **`productos.json`** como respaldo.
-- Para cambiar de cliente se edita **solo `config.js`**.
+- Para cambiar de cliente se edita **solo `config.js`** (y se corre un comando
+  para la vista previa del enlace en WhatsApp, ver paso 6).
 
 ```
 ├── config.js                ★ Lo único que se edita por cliente
 ├── productos.json           Respaldo si el Google Sheet no responde
 ├── plantilla_productos.csv  Para importar en Google Sheets
 ├── index.html  css/  js/    El sitio (no se toca)
-├── img/demo/                Fotos de ejemplo
+├── img/                     Fotos de productos (ver img/LEEME.md) e imagen para compartir
 ├── generar_qr.py            QR para imprimir con el nombre de la tienda
+├── actualizar_compartir.py  Vista previa del enlace (WhatsApp/Facebook)
 └── actualizar_respaldo.py   Copia el Sheet del cliente a productos.json
 ```
 
@@ -45,7 +47,9 @@ Ten a la mano: nombre de la tienda, WhatsApp, dirección, horario, color
 | `foto_url`   | Enlace a la foto (ver abajo)                | https://…/foto.jpg         |
 | `disponible` | `si` o `no`. Vacío cuenta como disponible   | no → se ve como *Agotado*  |
 
-**Fotos:** sirve cualquier enlace directo a imagen. Con **Google Drive**, sube
+**Fotos:** sirve cualquier enlace directo a imagen, o una ruta como
+`img/vestido-rojo.jpg` si subes la foto a la carpeta `img/` del repositorio
+(guía de tamaños en `img/LEEME.md`). Con **Google Drive**, sube
 la foto, pulsa *Compartir › Cualquier persona con el enlace* y pega el enlace tal cual:
 el catálogo lo convierte solo. Usa fotos verticales (4:5) para que se vean mejor.
 
@@ -62,11 +66,12 @@ nombreTienda: "Boutique Lupita",
 eslogan: "Moda para toda la familia",
 logo: "",                       // URL de imagen o vacío para usar iniciales
 colorPrincipal: "#C2185B",
-whatsapp: "525512345678",       // 52 + 10 dígitos, sin + ni espacios
-direccion: "Av. Juárez 123, Centro, Oaxaca, Oax.",
+whatsapp: "522461234567",       // 52 + 10 dígitos, sin + ni espacios
+direccion: "Av. Juárez 25, Centro, Tlaxcala, Tlax.",
 horario: "Lun a Sáb 10:00 – 20:00",
 csvUrl: "https://docs.google.com/spreadsheets/d/e/…/pub?output=csv",
 urlSitio: "https://TU-USUARIO.github.io/boutique-lupita/",
+imagenCompartir: "",            // vacío = se genera una con nombre y color
 ```
 
 Respeta las comillas `"` y la coma al final de cada línea. Pulsa **Commit changes**.
@@ -80,12 +85,26 @@ Respeta las comillas `"` y la coma al final de cada línea. Pulsa **Commit chang
 3. Espera 1–2 minutos: la dirección aparece arriba en esa misma página.
    Debe coincidir con `urlSitio`.
 
-### 6. Genera el QR para imprimir (1 min)
-En tu computadora, dentro de la carpeta del repositorio:
+### 6. Vista previa del enlace y QR (2 min)
+WhatsApp no ejecuta JavaScript al mostrar un enlace, así que el título, la
+descripción y la imagen deben quedar escritos en `index.html`. Un comando lo
+hace por ti a partir de `config.js`. En tu computadora, dentro de la carpeta del
+repositorio:
 
 ```bash
 pip install -r requirements.txt
 ```
+
+```bash
+python actualizar_compartir.py
+```
+
+Esto reescribe las etiquetas Open Graph de `index.html` y crea
+`img/compartir.png` (1200×630) con el nombre, eslogan y color de la tienda. Si
+prefieres una foto propia, pon su ruta o URL en `imagenCompartir`. **Sube los dos
+archivos** a GitHub. Repite este paso si cambias nombre, eslogan, color o URL.
+
+Después genera el QR:
 
 ```bash
 python generar_qr.py
@@ -101,6 +120,9 @@ quitar la frase de abajo y `--url` para otra dirección.
 - [ ] Elige una talla › **Pedir por WhatsApp** › abre el chat correcto con el mensaje.
 - [ ] Un producto con `disponible = no` se ve gris con la etiqueta *Agotado*.
 - [ ] Escanea el QR impreso o en pantalla.
+- [ ] Mándate el enlace por WhatsApp: debe salir la imagen con el nombre. Si
+      sale una vista vieja, WhatsApp la guarda en caché unas horas; prueba
+      pegando el enlace con `?1` al final.
 - [ ] *(Recomendado)* Ejecuta `python actualizar_respaldo.py` y sube el
       `productos.json` nuevo, para que el respaldo tenga los productos del cliente
       y no los de ejemplo.
@@ -129,7 +151,8 @@ y abre http://localhost:8000.
 |---|---|
 | Salen los productos de ejemplo | `csvUrl` vacío o el Sheet no está publicado como **CSV**. En la consola del navegador (F12) aparece el motivo; `document.body.dataset.fuente` dice `csv` o `json`. |
 | Página sin color/nombre ("Mi tienda") | Error de sintaxis en `config.js`: falta una coma o unas comillas. |
-| Una foto sale como gancho gris | El enlace no es público o no es una imagen. En Drive: *Cualquier persona con el enlace*. |
+| Una foto sale como gancho gris | El enlace no es público o no es una imagen. En Drive: *Cualquier persona con el enlace*. Fotos subidas a `img/`: revisa que el nombre coincida exacto, con minúsculas (ver `img/LEEME.md`). |
+| El enlace en WhatsApp sale sin imagen | Corre `python actualizar_compartir.py`, sube `index.html` e `img/compartir.png`, y revisa que `urlSitio` sea la dirección real. |
 | WhatsApp abre otro número | `whatsapp` debe ser `52` + 10 dígitos, sin `+`. |
 | Cambié el Sheet y no se ve | Espera ~5 min y recarga. |
 | Cambié el código y no se ve en Pages | Espera 1–2 min; revisa **Actions** en GitHub. |

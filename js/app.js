@@ -304,8 +304,13 @@
       var img = document.createElement("img");
       img.src = p.foto;
       img.alt = p.nombre;
+      // Lazy loading: las 4 primeras (visibles al abrir) cargan de inmediato y
+      // las 2 primeras con prioridad; el resto solo al acercarse con el scroll.
       img.loading = indice < 4 ? "eager" : "lazy";
+      if (indice < 2) img.fetchPriority = "high";
       img.decoding = "async";
+      img.width = 800;  // proporción 4:5 para que el navegador reserve el espacio
+      img.height = 1000;
       img.onerror = function () { img.remove(); foto.classList.add("sin-foto"); };
       foto.appendChild(img);
     } else foto.classList.add("sin-foto");

@@ -18,10 +18,10 @@ window.CONFIG = {
   colorPrincipal: "#C2185B",
 
   // WhatsApp con código de país, sin + ni espacios. México: 52 + 10 dígitos
-  whatsapp: "525512345678",
+  whatsapp: "522460000000",
 
   // Dirección tal como se buscaría en Google Maps
-  direccion: "Av. Juárez 123, Centro, Oaxaca, Oax.",
+  direccion: "Av. Juárez 25, Centro, 90000 Tlaxcala de Xicohténcatl, Tlax.",
 
   // Horario libre
   horario: "Lun a Sáb 10:00 – 20:00 · Dom 11:00 – 16:00",
@@ -30,6 +30,11 @@ window.CONFIG = {
   // en la web › CSV). Vacío "" = usar solo productos.json
   csvUrl: "",
 
-  // Dirección pública del catálogo (GitHub Pages). La usa generar_qr.py
-  urlSitio: "https://usuario.github.io/boutique-lupita/",
+  // Dirección pública del catálogo (GitHub Pages). La usan generar_qr.py y
+  // actualizar_compartir.py
+  urlSitio: "https://dstordxion.github.io/catalogo-tienda/",
+
+  // Imagen al compartir el enlace por WhatsApp/Facebook (1200×630).
+  // Vacío "" = actualizar_compartir.py genera una con el nombre y el color.
+  imagenCompartir: "",
 };
